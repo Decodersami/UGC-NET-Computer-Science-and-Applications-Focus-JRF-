@@ -25,3 +25,7 @@ To build a well-organized, reliable, and continuously evolving learning resource
 Contributions, suggestions, and knowledge-sharing are welcome. Let's make JRF preparation more structured, accessible, and effective!
 
 ⭐ Star this repository if you find it useful.
+
+# Repository Resources
+
+This repository contains organized resources for both Paper I and Paper II of the UGC NET Computer Science and Applications examination.
